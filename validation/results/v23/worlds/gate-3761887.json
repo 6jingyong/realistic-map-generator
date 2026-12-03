@@ -1,0 +1,129 @@
+{
+  "seed": 3761887,
+  "auto": "old",
+  "resolutions": [
+    {
+      "checks": {
+        "land_area": true,
+        "largest_land": true,
+        "large_components": true,
+        "continental_shelf_islands": true,
+        "oceanic_islands": false,
+        "shelf_area": true,
+        "high_landforms": true,
+        "same_modern_plate_topology": true,
+        "split_and_accretion": true
+      },
+      "macro_check": true,
+      "daughter_land_million_km2": 27.386881698104638,
+      "daughter_component_tracer_fraction": 0.9795019713616624,
+      "largest_land_delta_pct_points": -14.887707551156424,
+      "largest_land_old_pct": 56.54759866528342,
+      "land_area_delta_pct_points": -0.050255476367411234,
+      "large_components_delta": 2,
+      "non_daughter_dry_land_over_300m_change_pct": 1.3370119499909183,
+      "events": [
+        {
+          "kind": "split",
+          "sites": 1074,
+          "source_xyz": [
+            0.008731208168376685,
+            0.7731487330098169,
+            0.6341646494793253
+          ],
+          "destination_xyz": [
+            0.10484873356796609,
+            0.7897502977107212,
+            0.6044015307186282
+          ],
+          "displacement_km": 650.0000000000001,
+          "rotation_deg": 5.845590438471749,
+          "max_assignment_error_km": 199.1858860277925,
+          "contact_edges": 0,
+          "macro": true
+        },
+        {
+          "kind": "accretion",
+          "sites": 54,
+          "source_xyz": [
+            0.324543002146173,
+            -0.9205157610223391,
+            -0.21753752197589488
+          ],
+          "destination_xyz": [
+            -0.30835365204079407,
+            -0.9458543342993412,
+            -0.10137851626580013
+          ],
+          "displacement_km": 4177.129153124747,
+          "rotation_deg": 42.17415468135739,
+          "max_assignment_error_km": 221.33394132047755,
+          "contact_edges": 9
+        }
+      ],
+      "width": 512
+    },
+    {
+      "checks": {
+        "land_area": true,
+        "largest_land": true,
+        "large_components": true,
+        "continental_shelf_islands": true,
+        "oceanic_islands": true,
+        "shelf_area": true,
+        "high_landforms": true,
+        "same_modern_plate_topology": true,
+        "split_and_accretion": true
+      },
+      "macro_check": true,
+      "daughter_land_million_km2": 27.36141861961776,
+      "daughter_component_tracer_fraction": 0.9807709715837445,
+      "largest_land_delta_pct_points": -15.044765250221857,
+      "largest_land_old_pct": 56.79756487184851,
+      "land_area_delta_pct_points": -0.046549838837904645,
+      "large_components_delta": 1,
+      "non_daughter_dry_land_over_300m_change_pct": 1.325530839627416,
+      "events": [
+        {
+          "kind": "split",
+          "sites": 1074,
+          "source_xyz": [
+            0.008731208168376685,
+            0.7731487330098169,
+            0.6341646494793253
+          ],
+          "destination_xyz": [
+            0.10484873356796609,
+            0.7897502977107212,
+            0.6044015307186282
+          ],
+          "displacement_km": 650.0000000000001,
+          "rotation_deg": 5.845590438471749,
+          "max_assignment_error_km": 199.1858860277925,
+          "contact_edges": 0,
+          "macro": true
+        },
+        {
+          "kind": "accretion",
+          "sites": 54,
+          "source_xyz": [
+            0.324543002146173,
+            -0.9205157610223391,
+            -0.21753752197589488
+          ],
+          "destination_xyz": [
+            -0.30835365204079407,
+            -0.9458543342993412,
+            -0.10137851626580013
+          ],
+          "displacement_km": 4177.129153124747,
+          "rotation_deg": 42.17415468135739,
+          "max_assignment_error_km": 221.33394132047755,
+          "contact_edges": 9
+        }
+      ],
+      "width": 1024
+    }
+  ],
+  "dominant_reduction_pass": true
+}
