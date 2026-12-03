@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Realistic Map Generator · V0.23 气候与水文</title>
+<link rel="stylesheet" href="map.css">
+<script defer src="worlds.js"></script>
+<script defer src="map.js"></script>
+</head>
+<body>
+<main>
+<header><h1>Realistic Map Generator</h1><p>V0.23 · 气候、表层海洋与水文</p></header>
+<section class="controls" aria-label="地图设置">
+<label>种子 <select id="seed"></select></label>
+<label>采样宽度 <select id="width"></select></label>
+<label>地图尺度 <select id="scale"><option value="medium">中型 · 60° × 40°</option><option value="large">大型 · 150° × 100°</option><option value="huge" selected>巨大 · 全球</option></select></label>
+<label>图层 <select id="layer"><option value="terrain">高程</option><option value="sun">太阳入射</option><option value="air">气温</option><option value="wind">风带</option><option value="sst">海温</option><option value="current">表层洋流</option><option value="rain">降水</option><option value="runoff">地表径流</option><option value="snow">固态降水</option><option value="biome">潜在植被</option><option value="water" selected>湖泊与河道</option><option value="basin">汇流与流域</option><option value="game">通航与洪泛候选</option><option value="fresh">水源邻近候选</option></select></label>
+<label>时段 <select id="season"><option value="annual">年平均</option><option value="0">北半球暖半年</option><option value="1">北半球冷半年</option></select></label>
+</section>
+<p id="status" role="status"></p>
+<div class="layout">
+<section class="map-panel" aria-label="主地图">
+  <canvas id="map" aria-label="主地图，点击查看地块"></canvas>
+  <ul id="legend" aria-label="图例"></ul>
+  <dl id="inspect" aria-live="polite"></dl>
+</section>
+<aside class="side">
+<h2>全球概览</h2>
+<canvas id="overview" tabindex="0" aria-label="点击或用方向键改变取景位置"></canvas>
+<h2 class="case-title">河流与湖泊</h2>
+<label>定位案例 <select id="cases"></select></label>
+<p id="caseInfo"></p>
+<button type="button" id="outlet" disabled>定位流域出口</button>
+<dl id="stats"></dl>
+</aside>
+</div>
+</main>
+</body>
+</html>
