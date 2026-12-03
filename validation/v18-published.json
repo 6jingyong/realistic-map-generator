@@ -1,0 +1,945 @@
+[
+  {
+    "land_pct": 35.82724996748019,
+    "shelf_pct_ocean": 6.20380602513106,
+    "continental_submerged_pct": 10.439459526360565,
+    "candidate_islands": 0,
+    "connected_islands": 0,
+    "peak": 5282.204670024549,
+    "minimum": -9211.989829658507,
+    "cases": [],
+    "shelf_pct": 6.20380602513106,
+    "mean_depth_m": 4023.9709742705954,
+    "deep_pct": 67.2124855740576,
+    "deepest_m": 9211.989829658507,
+    "peak_m": 5282.204670024549,
+    "finite": true,
+    "largest_land_km2": 90708231.80384411,
+    "large_land_components": 3,
+    "islands_10k_500k": 11,
+    "oceanic_islands_10k_500k": 10,
+    "largest_land_components_km2": [
+      90708231.80384411,
+      50154847.46295659,
+      40694538.917964675,
+      380528.4700256229,
+      208003.26968367983,
+      159548.18955755807,
+      115499.75756121441,
+      97455.8733706345
+    ],
+    "enclosed_negative_km2": 1850531.1019531398,
+    "largest_enclosed_negative_km2": 452900.8588204023,
+    "terrain_pct": {
+      "mountain": 22.599236654298245,
+      "highland": 15.412152994934972,
+      "hill": 32.573680219791775,
+      "plain": 29.414930130975
+    },
+    "peninsula_candidates": 1,
+    "peninsula_areas_km2": [
+      1209083.1398684653
+    ],
+    "close_land_pairs": 6,
+    "seed": 124609,
+    "width": 512,
+    "mode": "new",
+    "crust_pct": 39.701826897499615
+  },
+  {
+    "land_pct": 30.448721568991267,
+    "shelf_pct_ocean": 4.698962264960821,
+    "continental_submerged_pct": 9.605582619494966,
+    "candidate_islands": 0,
+    "connected_islands": 0,
+    "peak": 5406.543768508689,
+    "minimum": -8981.700087571846,
+    "cases": [],
+    "shelf_pct": 4.698962264960821,
+    "mean_depth_m": 4250.11463267605,
+    "deep_pct": 72.80548534377188,
+    "deepest_m": 8981.700087571846,
+    "peak_m": 5406.543768508689,
+    "finite": true,
+    "largest_land_km2": 76212644.09346144,
+    "large_land_components": 3,
+    "islands_10k_500k": 9,
+    "oceanic_islands_10k_500k": 7,
+    "largest_land_components_km2": [
+      76212644.09346144,
+      62911906.48904775,
+      15187198.130141124,
+      290578.89074976416,
+      172366.88008785943,
+      160222.77006893491,
+      131384.40844059148,
+      95460.01289901929
+    ],
+    "enclosed_negative_km2": 386675.32062379166,
+    "largest_enclosed_negative_km2": 186883.03269367234,
+    "terrain_pct": {
+      "mountain": 29.499479655999533,
+      "highland": 19.310035066828558,
+      "hill": 26.295307865993244,
+      "plain": 24.89517741117866
+    },
+    "peninsula_candidates": 2,
+    "peninsula_areas_km2": [
+      2209145.457249204,
+      931217.3472902343
+    ],
+    "close_land_pairs": 4,
+    "seed": 157,
+    "width": 512,
+    "mode": "new",
+    "crust_pct": 33.095320246290186
+  },
+  {
+    "land_pct": 37.31134764620889,
+    "shelf_pct_ocean": 5.624467955577109,
+    "continental_submerged_pct": 8.060645583923964,
+    "candidate_islands": 1,
+    "connected_islands": 0,
+    "peak": 5709.344550871071,
+    "minimum": -8765.96828168591,
+    "cases": [],
+    "shelf_pct": 5.624467955577109,
+    "mean_depth_m": 4223.500493057747,
+    "deep_pct": 72.17247349250827,
+    "deepest_m": 8765.96828168591,
+    "peak_m": 5709.344550871071,
+    "finite": true,
+    "largest_land_km2": 102865408.37154602,
+    "large_land_components": 2,
+    "islands_10k_500k": 7,
+    "oceanic_islands_10k_500k": 6,
+    "largest_land_components_km2": [
+      102865408.37154602,
+      86305886.65155293,
+      389075.00777825416,
+      317845.73382321146,
+      287127.16382626584,
+      62525.574575621606,
+      26573.86824327182,
+      15824.407756090503
+    ],
+    "enclosed_negative_km2": 360182.9195133829,
+    "largest_enclosed_negative_km2": 219953.25613360712,
+    "terrain_pct": {
+      "mountain": 27.693796222899508,
+      "highland": 22.062576232352004,
+      "hill": 24.49236077839309,
+      "plain": 25.75126676635539
+    },
+    "peninsula_candidates": 0,
+    "peninsula_areas_km2": [],
+    "close_land_pairs": 4,
+    "seed": 314159,
+    "width": 512,
+    "mode": "new",
+    "crust_pct": 39.96821721023642
+  },
+  {
+    "land_pct": 36.749565947070046,
+    "shelf_pct_ocean": 6.0102772049033035,
+    "continental_submerged_pct": 7.7547724528669555,
+    "candidate_islands": 1,
+    "connected_islands": 1,
+    "peak": 6517.585896334701,
+    "minimum": -8921.73134430915,
+    "cases": [
+      {
+        "id": 3,
+        "area": 13599.300149047425,
+        "parent_area": 139760117.2958394
+      }
+    ],
+    "shelf_pct": 6.0102772049033035,
+    "mean_depth_m": 4094.9987802910227,
+    "deep_pct": 69.48314387512224,
+    "deepest_m": 8921.73134430915,
+    "peak_m": 6517.585896334701,
+    "finite": true,
+    "largest_land_km2": 139760117.2958394,
+    "large_land_components": 4,
+    "islands_10k_500k": 14,
+    "oceanic_islands_10k_500k": 13,
+    "largest_land_components_km2": [
+      139760117.2958394,
+      37452343.41459664,
+      5974124.970146023,
+      3753180.792871795,
+      110899.23470426108,
+      52948.11062426036,
+      45061.73318826032,
+      37173.03816406159
+    ],
+    "enclosed_negative_km2": 526100.7805803401,
+    "largest_enclosed_negative_km2": 243742.13258818627,
+    "terrain_pct": {
+      "mountain": 28.07285196617717,
+      "highland": 16.2273536254195,
+      "hill": 29.7995024123911,
+      "plain": 25.900291996012243
+    },
+    "peninsula_candidates": 1,
+    "peninsula_areas_km2": [
+      213596.12495004045
+    ],
+    "close_land_pairs": 5,
+    "seed": 42,
+    "width": 512,
+    "mode": "new",
+    "crust_pct": 39.360578847953185
+  },
+  {
+    "land_pct": 31.768365271017096,
+    "shelf_pct_ocean": 6.932040365526883,
+    "continental_submerged_pct": 11.02620183032988,
+    "candidate_islands": 1,
+    "connected_islands": 0,
+    "peak": 4699.555937311754,
+    "minimum": -8707.794079890678,
+    "cases": [],
+    "shelf_pct": 6.932040365526882,
+    "mean_depth_m": 4045.2842183051057,
+    "deep_pct": 68.30176642615356,
+    "deepest_m": 8707.794079890678,
+    "peak_m": 4699.555937311754,
+    "finite": true,
+    "largest_land_km2": 107202052.60616541,
+    "large_land_components": 4,
+    "islands_10k_500k": 3,
+    "oceanic_islands_10k_500k": 2,
+    "largest_land_components_km2": [
+      107202052.60616541,
+      28233820.95422404,
+      23582734.27244986,
+      2454583.9683693848,
+      283032.55330318335,
+      214315.52012383813,
+      13583.856470823763,
+      6109.812466302096
+    ],
+    "enclosed_negative_km2": 2636497.516354191,
+    "largest_enclosed_negative_km2": 1540594.3731722042,
+    "terrain_pct": {
+      "mountain": 23.580484405543306,
+      "highland": 12.148120978716026,
+      "hill": 30.958531910918204,
+      "plain": 33.31286270482246
+    },
+    "peninsula_candidates": 1,
+    "peninsula_areas_km2": [
+      290232.8327421235
+    ],
+    "close_land_pairs": 0,
+    "seed": 60239,
+    "width": 512,
+    "mode": "new",
+    "crust_pct": 35.83614661090227
+  },
+  {
+    "land_pct": 32.20277810696619,
+    "shelf_pct_ocean": 7.314426938379475,
+    "continental_submerged_pct": 13.511607457068973,
+    "candidate_islands": 4,
+    "connected_islands": 2,
+    "peak": 5669.967994859885,
+    "minimum": -8930.656392037803,
+    "cases": [
+      {
+        "id": 7,
+        "area": 47184.61225056178,
+        "parent_area": 5238368.240275251
+      },
+      {
+        "id": 18,
+        "area": 48663.28945854497,
+        "parent_area": 155438477.55447245
+      }
+    ],
+    "shelf_pct": 7.314426938379475,
+    "mean_depth_m": 4008.6590173144527,
+    "deep_pct": 67.33205325972496,
+    "deepest_m": 8930.656392037803,
+    "peak_m": 5669.967994859885,
+    "finite": true,
+    "largest_land_km2": 155438477.55447245,
+    "large_land_components": 3,
+    "islands_10k_500k": 22,
+    "oceanic_islands_10k_500k": 17,
+    "largest_land_components_km2": [
+      155438477.55447245,
+      5238368.240275251,
+      1732717.1886312836,
+      368138.4147014351,
+      187343.12011068987,
+      171858.11129824255,
+      144706.49784975097,
+      140674.45457564783
+    ],
+    "enclosed_negative_km2": 1058349.5091810015,
+    "largest_enclosed_negative_km2": 203841.75368789677,
+    "terrain_pct": {
+      "mountain": 27.55592712441244,
+      "highland": 17.3307305338314,
+      "hill": 31.689234191172645,
+      "plain": 23.424108150583486
+    },
+    "peninsula_candidates": 1,
+    "peninsula_areas_km2": [
+      1183404.3244188267
+    ],
+    "close_land_pairs": 15,
+    "seed": 86753,
+    "width": 512,
+    "mode": "new",
+    "crust_pct": 36.58135520193488
+  },
+  {
+    "land_pct": 35.52572805955238,
+    "shelf_pct_ocean": 6.1031339100046065,
+    "continental_submerged_pct": 9.059879292288812,
+    "candidate_islands": 3,
+    "connected_islands": 3,
+    "peak": 6171.881270095776,
+    "minimum": -9167.379245413202,
+    "cases": [
+      {
+        "id": 2,
+        "area": 20748.465077661942,
+        "parent_area": 137746517.06360537
+      },
+      {
+        "id": 10,
+        "area": 11676.96180825326,
+        "parent_area": 137746517.06360537
+      },
+      {
+        "id": 37,
+        "area": 71979.1422837559,
+        "parent_area": 15388434.14446889
+      }
+    ],
+    "shelf_pct": 6.103133910004607,
+    "mean_depth_m": 4067.916609655039,
+    "deep_pct": 68.64557506800234,
+    "deepest_m": 9167.379245413202,
+    "peak_m": 6171.881270095776,
+    "finite": true,
+    "largest_land_km2": 137746517.06360537,
+    "large_land_components": 4,
+    "islands_10k_500k": 18,
+    "oceanic_islands_10k_500k": 14,
+    "largest_land_components_km2": [
+      137746517.06360537,
+      23078447.00759322,
+      15388434.14446889,
+      3693439.3973870217,
+      376144.15015497943,
+      142132.96098550822,
+      122224.39526082375,
+      100924.66946629953
+    ],
+    "enclosed_negative_km2": 2498650.929966715,
+    "largest_enclosed_negative_km2": 799640.9754771168,
+    "terrain_pct": {
+      "mountain": 28.34918538514386,
+      "highland": 13.695905265184267,
+      "hill": 27.847045989445206,
+      "plain": 30.10786336022668
+    },
+    "peninsula_candidates": 1,
+    "peninsula_areas_km2": [
+      226253.4620306078
+    ],
+    "close_land_pairs": 15,
+    "seed": 90817,
+    "width": 512,
+    "mode": "new",
+    "crust_pct": 38.53712897579564
+  },
+  {
+    "land_pct": 30.647750535726956,
+    "shelf_pct_ocean": 5.670329459530996,
+    "continental_submerged_pct": 10.364364269822493,
+    "candidate_islands": 2,
+    "connected_islands": 2,
+    "peak": 4894.936832201277,
+    "minimum": -8651.018550515564,
+    "cases": [
+      {
+        "id": 3,
+        "area": 15741.871594649381,
+        "parent_area": 110364973.72977723
+      },
+      {
+        "id": 17,
+        "area": 145734.73358373236,
+        "parent_area": 12191240.863779305
+      }
+    ],
+    "shelf_pct": 5.670329459530996,
+    "mean_depth_m": 4172.796906931367,
+    "deep_pct": 71.22790913156152,
+    "deepest_m": 8651.018550515564,
+    "peak_m": 4894.936832201277,
+    "finite": true,
+    "largest_land_km2": 110364973.72977723,
+    "large_land_components": 3,
+    "islands_10k_500k": 19,
+    "oceanic_islands_10k_500k": 16,
+    "largest_land_components_km2": [
+      110364973.72977723,
+      31868669.17250968,
+      12191240.863779305,
+      874175.1231730598,
+      177961.91999318436,
+      171014.16902214906,
+      145734.73358373236,
+      93912.25032014429
+    ],
+    "enclosed_negative_km2": 3057640.772976558,
+    "largest_enclosed_negative_km2": 1511511.7635653494,
+    "terrain_pct": {
+      "mountain": 29.828409764037954,
+      "highland": 21.752005216411142,
+      "hill": 28.351242284126066,
+      "plain": 20.06834273542484
+    },
+    "peninsula_candidates": 2,
+    "peninsula_areas_km2": [
+      1092706.5101984772,
+      968178.7906590124
+    ],
+    "close_land_pairs": 9,
+    "seed": 982,
+    "width": 256,
+    "mode": "new",
+    "crust_pct": 33.943246873711104
+  },
+  {
+    "land_pct": 30.67045944535719,
+    "shelf_pct_ocean": 5.373051449707111,
+    "continental_submerged_pct": 10.435026952018205,
+    "candidate_islands": 3,
+    "connected_islands": 3,
+    "peak": 5228.439868732282,
+    "minimum": -8815.183669810844,
+    "cases": [
+      {
+        "id": 3,
+        "area": 11662.320646870117,
+        "parent_area": 110036341.78145942
+      },
+      {
+        "id": 7,
+        "area": 10986.428205153872,
+        "parent_area": 110036341.78145942
+      },
+      {
+        "id": 13,
+        "area": 48867.45668351005,
+        "parent_area": 32409283.659813356
+      }
+    ],
+    "shelf_pct": 5.373051449707112,
+    "mean_depth_m": 4193.872539949576,
+    "deep_pct": 71.56261941710332,
+    "deepest_m": 8815.183669810844,
+    "peak_m": 5228.439868732282,
+    "finite": true,
+    "largest_land_km2": 110036341.78145942,
+    "large_land_components": 3,
+    "islands_10k_500k": 13,
+    "oceanic_islands_10k_500k": 9,
+    "largest_land_components_km2": [
+      110036341.78145942,
+      32409283.659813356,
+      12280445.989225267,
+      965097.4304629054,
+      228642.9177464442,
+      134391.03114571294,
+      131770.49742226995,
+      48867.45668351005
+    ],
+    "enclosed_negative_km2": 2771279.052783175,
+    "largest_enclosed_negative_km2": 1396489.8476500742,
+    "terrain_pct": {
+      "mountain": 31.208197070066017,
+      "highland": 22.740560377587137,
+      "hill": 28.69644663562009,
+      "plain": 17.35479591672675
+    },
+    "peninsula_candidates": 5,
+    "peninsula_areas_km2": [
+      912759.8243186749,
+      235310.64212554425,
+      230678.00885894377,
+      222346.93134740705,
+      194181.35789540305
+    ],
+    "close_land_pairs": 5,
+    "seed": 982,
+    "width": 512,
+    "mode": "new",
+    "crust_pct": 33.94634000851639
+  },
+  {
+    "land_pct": 36.4859316680128,
+    "shelf_pct_ocean": 5.391513327056872,
+    "continental_submerged_pct": 9.088290118740877,
+    "candidate_islands": 0,
+    "connected_islands": 0,
+    "peak": 5281.139184080747,
+    "minimum": -9212.176644963736,
+    "cases": [],
+    "shelf_pct": 5.391513327056872,
+    "mean_depth_m": 4123.439732956631,
+    "deep_pct": 70.75982355975064,
+    "deepest_m": 9212.176644963736,
+    "peak_m": 5281.139184080747,
+    "finite": true,
+    "largest_land_km2": 101278251.46724923,
+    "large_land_components": 2,
+    "islands_10k_500k": 16,
+    "oceanic_islands_10k_500k": 16,
+    "largest_land_components_km2": [
+      101278251.46724923,
+      83558898.34497751,
+      472706.3979929528,
+      205588.1058738223,
+      176371.9030138035,
+      142126.9520552633,
+      26917.72040512652,
+      25289.20530788634
+    ],
+    "enclosed_negative_km2": 1701105.9763519827,
+    "largest_enclosed_negative_km2": 835599.7473083611,
+    "terrain_pct": {
+      "mountain": 24.872767308617522,
+      "highland": 17.14988087050483,
+      "hill": 31.627894894284523,
+      "plain": 26.349456926593128
+    },
+    "peninsula_candidates": 1,
+    "peninsula_areas_km2": [
+      150762.5820056965
+    ],
+    "close_land_pairs": 8,
+    "seed": 124609,
+    "width": 512,
+    "mode": "old",
+    "crust_pct": 39.6708245512072
+  },
+  {
+    "land_pct": 29.83839709120104,
+    "shelf_pct_ocean": 5.194971597574245,
+    "continental_submerged_pct": 10.867307541045076,
+    "candidate_islands": 1,
+    "connected_islands": 1,
+    "peak": 5997.089240268903,
+    "minimum": -9017.90826836995,
+    "cases": [
+      {
+        "id": 2,
+        "area": 11575.6443961653,
+        "parent_area": 60871162.99614486
+      }
+    ],
+    "shelf_pct": 5.194971597574245,
+    "mean_depth_m": 4239.609346394498,
+    "deep_pct": 72.40693015381238,
+    "deepest_m": 9017.90826836995,
+    "peak_m": 5997.089240268903,
+    "finite": true,
+    "largest_land_km2": 60871162.99614486,
+    "large_land_components": 3,
+    "islands_10k_500k": 13,
+    "oceanic_islands_10k_500k": 11,
+    "largest_land_components_km2": [
+      60871162.99614486,
+      60022356.897314355,
+      30320356.585951332,
+      191820.26301483458,
+      175854.10807201362,
+      150440.56435282898,
+      95104.59689630284,
+      76143.34562452964
+    ],
+    "enclosed_negative_km2": 1025758.0585332529,
+    "largest_enclosed_negative_km2": 598014.8004904516,
+    "terrain_pct": {
+      "mountain": 24.31469295289315,
+      "highland": 17.47491159533008,
+      "hill": 30.225952279809313,
+      "plain": 27.984443171967442
+    },
+    "peninsula_candidates": 0,
+    "peninsula_areas_km2": [],
+    "close_land_pairs": 6,
+    "seed": 157,
+    "width": 512,
+    "mode": "old",
+    "crust_pct": 33.14556249415696
+  },
+  {
+    "land_pct": 37.06515930269057,
+    "shelf_pct_ocean": 5.397193712355141,
+    "continental_submerged_pct": 8.023071926642602,
+    "candidate_islands": 1,
+    "connected_islands": 0,
+    "peak": 5849.874663979269,
+    "minimum": -8758.659369402643,
+    "cases": [],
+    "shelf_pct": 5.397193712355141,
+    "mean_depth_m": 4211.819191335865,
+    "deep_pct": 72.07413903325438,
+    "deepest_m": 8758.659369402643,
+    "peak_m": 5849.874663979269,
+    "finite": true,
+    "largest_land_km2": 188192469.89107746,
+    "large_land_components": 1,
+    "islands_10k_500k": 9,
+    "oceanic_islands_10k_500k": 8,
+    "largest_land_components_km2": [
+      188192469.89107746,
+      224679.178718154,
+      204902.05437973537,
+      185851.55819424603,
+      58260.455936575934,
+      56603.69516565426,
+      34271.05780192799,
+      18290.794079856936
+    ],
+    "enclosed_negative_km2": 1031624.9523160297,
+    "largest_enclosed_negative_km2": 659314.2360405397,
+    "terrain_pct": {
+      "mountain": 30.903247071462093,
+      "highland": 24.51078252095571,
+      "hill": 26.598789127248256,
+      "plain": 17.98718128033395
+    },
+    "peninsula_candidates": 0,
+    "peninsula_areas_km2": [],
+    "close_land_pairs": 5,
+    "seed": 314159,
+    "width": 512,
+    "mode": "old",
+    "crust_pct": 39.951109430878525
+  },
+  {
+    "land_pct": 36.131013087235985,
+    "shelf_pct_ocean": 6.284421140560253,
+    "continental_submerged_pct": 9.160863204505777,
+    "candidate_islands": 2,
+    "connected_islands": 2,
+    "peak": 6274.782022740501,
+    "minimum": -8947.945656315445,
+    "cases": [
+      {
+        "id": 31,
+        "area": 17182.23783878857,
+        "parent_area": 134637988.64089444
+      },
+      {
+        "id": 32,
+        "area": 54819.17283755694,
+        "parent_area": 134637988.64089444
+      }
+    ],
+    "shelf_pct": 6.284421140560253,
+    "mean_depth_m": 4010.6342532425356,
+    "deep_pct": 67.3938527691729,
+    "deepest_m": 8947.945656315445,
+    "peak_m": 6274.782022740501,
+    "finite": true,
+    "largest_land_km2": 134637988.64089444,
+    "large_land_components": 2,
+    "islands_10k_500k": 15,
+    "oceanic_islands_10k_500k": 13,
+    "largest_land_components_km2": [
+      134637988.64089444,
+      48650774.36533522,
+      215010.81462671148,
+      123452.42977329095,
+      97713.75764456476,
+      84010.92932315139,
+      72850.8995199466,
+      67844.12826578143
+    ],
+    "enclosed_negative_km2": 1713627.299493846,
+    "largest_enclosed_negative_km2": 889544.1196965191,
+    "terrain_pct": {
+      "mountain": 32.31486025133648,
+      "highland": 13.469785918319324,
+      "hill": 27.996077011725188,
+      "plain": 26.21927681861902
+    },
+    "peninsula_candidates": 1,
+    "peninsula_areas_km2": [
+      174568.63209890542
+    ],
+    "close_land_pairs": 8,
+    "seed": 42,
+    "width": 512,
+    "mode": "old",
+    "crust_pct": 39.3985697491588
+  },
+  {
+    "land_pct": 31.30516297034309,
+    "shelf_pct_ocean": 7.407078848896101,
+    "continental_submerged_pct": 14.214692800040476,
+    "candidate_islands": 3,
+    "connected_islands": 3,
+    "peak": 5605.0412890382,
+    "minimum": -8519.263127963357,
+    "cases": [
+      {
+        "id": 18,
+        "area": 18313.79280518049,
+        "parent_area": 31559701.263010506
+      },
+      {
+        "id": 26,
+        "area": 22969.623395774914,
+        "parent_area": 40254937.279484525
+      },
+      {
+        "id": 35,
+        "area": 43072.27427986908,
+        "parent_area": 40254937.279484525
+      }
+    ],
+    "shelf_pct": 7.4070788488961,
+    "mean_depth_m": 3964.921445161433,
+    "deep_pct": 66.88901320328397,
+    "deepest_m": 8519.263127963357,
+    "peak_m": 5605.0412890382,
+    "finite": true,
+    "largest_land_km2": 44576495.96792686,
+    "large_land_components": 4,
+    "islands_10k_500k": 11,
+    "oceanic_islands_10k_500k": 8,
+    "largest_land_components_km2": [
+      44576495.96792686,
+      41658964.58167743,
+      40254937.279484525,
+      31559701.263010506,
+      519523.4698305139,
+      294583.52880524803,
+      261122.62025822973,
+      127781.81733699355
+    ],
+    "enclosed_negative_km2": 846414.7995953774,
+    "largest_enclosed_negative_km2": 333471.6568152333,
+    "terrain_pct": {
+      "mountain": 24.874049749951055,
+      "highland": 9.554255334629156,
+      "hill": 32.77767953820637,
+      "plain": 32.79401537721341
+    },
+    "peninsula_candidates": 2,
+    "peninsula_areas_km2": [
+      195568.3077640842,
+      184660.4023972541
+    ],
+    "close_land_pairs": 8,
+    "seed": 60239,
+    "width": 512,
+    "mode": "old",
+    "crust_pct": 35.881490726098676
+  },
+  {
+    "land_pct": 32.70555767524275,
+    "shelf_pct_ocean": 6.522687743392163,
+    "continental_submerged_pct": 11.406153895926147,
+    "candidate_islands": 4,
+    "connected_islands": 4,
+    "peak": 5684.392993342072,
+    "minimum": -8930.655637659329,
+    "cases": [
+      {
+        "id": 13,
+        "area": 23603.735209650935,
+        "parent_area": 38666509.19378279
+      },
+      {
+        "id": 18,
+        "area": 60370.63460030165,
+        "parent_area": 38666509.19378279
+      },
+      {
+        "id": 20,
+        "area": 76061.0454024435,
+        "parent_area": 52304234.777863264
+      },
+      {
+        "id": 22,
+        "area": 38779.17239958664,
+        "parent_area": 52304234.777863264
+      }
+    ],
+    "shelf_pct": 6.522687743392164,
+    "mean_depth_m": 4037.1784653087407,
+    "deep_pct": 67.70287959792152,
+    "deepest_m": 8930.655637659329,
+    "peak_m": 5684.392993342072,
+    "finite": true,
+    "largest_land_km2": 53177836.32671448,
+    "large_land_components": 4,
+    "islands_10k_500k": 18,
+    "oceanic_islands_10k_500k": 13,
+    "largest_land_components_km2": [
+      53177836.32671448,
+      52304234.777863264,
+      38666509.19378279,
+      21697439.45664637,
+      202765.30446663251,
+      150586.99519931033,
+      90600.6700178156,
+      85659.41535565545
+    ],
+    "enclosed_negative_km2": 2244916.3772368687,
+    "largest_enclosed_negative_km2": 892305.5714511812,
+    "terrain_pct": {
+      "mountain": 31.346459250728,
+      "highland": 15.60653118839266,
+      "hill": 31.476196679288684,
+      "plain": 21.57081288159064
+    },
+    "peninsula_candidates": 2,
+    "peninsula_areas_km2": [
+      3579014.741018833,
+      481241.5295373024
+    ],
+    "close_land_pairs": 11,
+    "seed": 86753,
+    "width": 512,
+    "mode": "old",
+    "crust_pct": 36.574065474691416
+  },
+  {
+    "land_pct": 35.14419281931885,
+    "shelf_pct_ocean": 6.612135492915712,
+    "continental_submerged_pct": 9.886026784486912,
+    "candidate_islands": 4,
+    "connected_islands": 4,
+    "peak": 6057.863881943034,
+    "minimum": -9228.965999170296,
+    "cases": [
+      {
+        "id": 11,
+        "area": 29908.979885249297,
+        "parent_area": 59513128.83150897
+      },
+      {
+        "id": 13,
+        "area": 27622.59323708604,
+        "parent_area": 21094889.56683007
+      },
+      {
+        "id": 33,
+        "area": 17012.759256453344,
+        "parent_area": 38268267.84438855
+      },
+      {
+        "id": 35,
+        "area": 36910.23490075341,
+        "parent_area": 38268267.84438855
+      }
+    ],
+    "shelf_pct": 6.612135492915711,
+    "mean_depth_m": 3972.259388105824,
+    "deep_pct": 65.90202712961602,
+    "deepest_m": 9228.965999170296,
+    "peak_m": 6057.863881943034,
+    "finite": true,
+    "largest_land_km2": 59513128.83150897,
+    "large_land_components": 4,
+    "islands_10k_500k": 20,
+    "oceanic_islands_10k_500k": 16,
+    "largest_land_components_km2": [
+      59513128.83150897,
+      59422575.70717879,
+      38268267.84438855,
+      21094889.56683007,
+      166040.17211418058,
+      139231.68451466874,
+      93982.36511088112,
+      54999.35829322527
+    ],
+    "enclosed_negative_km2": 1880758.9694478835,
+    "largest_enclosed_negative_km2": 907886.1758072329,
+    "terrain_pct": {
+      "mountain": 23.85582163813857,
+      "highland": 18.425943500316794,
+      "hill": 33.24695468967066,
+      "plain": 24.471280171873968
+    },
+    "peninsula_candidates": 0,
+    "peninsula_areas_km2": [],
+    "close_land_pairs": 15,
+    "seed": 90817,
+    "width": 512,
+    "mode": "old",
+    "crust_pct": 38.481697632509544
+  },
+  {
+    "land_pct": 30.2441049435023,
+    "shelf_pct_ocean": 6.351395042269815,
+    "continental_submerged_pct": 12.753827998774883,
+    "candidate_islands": 1,
+    "connected_islands": 1,
+    "peak": 5330.3277121546425,
+    "minimum": -9071.932952948837,
+    "cases": [
+      {
+        "id": 32,
+        "area": 26664.86211522767,
+        "parent_area": 53778378.506683104
+      }
+    ],
+    "shelf_pct": 6.351395042269815,
+    "mean_depth_m": 4099.7271962355435,
+    "deep_pct": 68.70316820658974,
+    "deepest_m": 9071.932952948837,
+    "peak_m": 5330.3277121546425,
+    "finite": true,
+    "largest_land_km2": 71790191.03856649,
+    "large_land_components": 3,
+    "islands_10k_500k": 14,
+    "oceanic_islands_10k_500k": 13,
+    "largest_land_components_km2": [
+      71790191.03856649,
+      53778378.506683104,
+      26933277.77958558,
+      931316.4435178227,
+      172267.81173384626,
+      108586.46687465637,
+      104724.49764449085,
+      76004.72528772672
+    ],
+    "enclosed_negative_km2": 1457885.4594806298,
+    "largest_enclosed_negative_km2": 385910.7758393427,
+    "terrain_pct": {
+      "mountain": 24.917884466416417,
+      "highland": 15.614103422538406,
+      "hill": 32.65175814427682,
+      "plain": 26.816253966768343
+    },
+    "peninsula_candidates": 4,
+    "peninsula_areas_km2": [
+      2198604.0671170317,
+      384713.100094104,
+      170841.83023048224,
+      145314.02760347983
+    ],
+    "close_land_pairs": 9,
+    "seed": 982,
+    "width": 512,
+    "mode": "old",
+    "crust_pct": 33.9383343072739
+  }
+]

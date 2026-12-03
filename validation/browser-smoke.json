@@ -1,0 +1,7 @@
+[
+  "historical V0.4 offline HTML, large mode and plate layer",
+  "new offline viewer, default 42 selects V0.17 baseline at width 512",
+  "current seed, sampling widths and all three scales",
+  "overview click and keyboard navigation, pixel inspection, plate and crust layers",
+  "arc and basin case navigation, experimental override, responsive render and no JS exceptions"
+]

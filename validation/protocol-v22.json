@@ -1,0 +1,17 @@
+{
+  "development": [42, 157, 982, 314159, 86753, 60239, 90817, 124609],
+  "regression": [271828, 104729, 524287, 20261203],
+  "held_out": [235711, 499979, 1000003, 1618033, 3141592, 3456781, 8000111, 4294967295],
+  "widths": [512, 1024],
+  "guard": "Use the unchanged per-world thresholds in protocol.json at both widths.",
+  "promotion": {
+    "held_out_both_widths_fraction_min": 0.6666666666666666,
+    "development_and_regression_both_widths_fraction_min": 0.6666666666666666,
+    "min_macro_fragment_sites": 240,
+    "min_macro_daughter_land_km2": 2500000,
+    "macro_effect": "A successful candidate needs one independent emergent daughter of at least 2.5 million km2 at both widths. Each seed must have a genuine geometry/height change, and fallback never counts as a candidate success.",
+    "dominant_continent_threshold_pct": 65,
+    "min_largest_land_reduction_pct_points": 3,
+    "dominant_worlds_macro_improvement_fraction_min": 0.6666666666666666
+  }
+}

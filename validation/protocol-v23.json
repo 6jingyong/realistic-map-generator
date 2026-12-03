@@ -1,0 +1,20 @@
+{
+  "development": [42, 314159, 524287],
+  "regression": [1618033],
+  "held_out": [3761887, 7777771],
+  "widths": [512, 1024],
+  "seasons": ["boreal_summer", "boreal_winter"],
+  "criteria": {
+    "terrain_fields_bitwise_read_only": true,
+    "atmosphere_and_surface_budget_relative_error_max": 1e-8,
+    "coast_flux_and_divergence_relative_error_max": 1e-10,
+    "requires_acyclic_receivers_reaching_ocean_or_depression": true,
+    "requires_connected_navigable_paths": true,
+    "orbital_hemisphere_polarity_and_equatorial_symmetry": true,
+    "requires_independent_gyre_and_upwelling_ablations": true,
+    "terminal_and_overflow_goldens": true,
+    "required_primary_metrics_cross_width": ["land_temperature_c", "land_rain_mm_yr", "land_runoff_mm_yr", "sea_surface_temperature_c"],
+    "cross_width_tolerance": {"land_temperature_c_absolute": 3, "sea_surface_temperature_c_absolute": 2.5, "land_rain_mm_yr_relative": 0.25, "land_runoff_mm_yr_relative": 0.33},
+    "cross_width_scope": "Area-weighted world means on both independently chosen V0.22 rasters. Local river paths, narrow currents and minimum-sized features may differ."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "historical_seeds": [42, 157, 982, 314159, 86753, 60239, 90817, 124609],
+  "additional_seeds": [271828, 104729, 524287, 20261203],
+  "world_widths": [512, 1024],
+  "earth_radius_km": 6371,
+  "guard": {
+    "max_land_area_change_percentage_points": 1.5,
+    "max_largest_land_share_increase_percentage_points": 1,
+    "max_loss_of_land_components_ge_1m_km2": 0,
+    "max_loss_of_shelf_connected_islands": 0,
+    "max_loss_of_oceanic_islands_10k_to_500k_km2": 1,
+    "max_shelf_area_change_percentage_points": 1.5,
+    "max_high_landform_loss_percentage_points": 2,
+    "require_both_resolution_passes_for_auto": true
+  }
+}
