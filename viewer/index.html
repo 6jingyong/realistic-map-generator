@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Realistic Map Generator · 陆地阶段</title>
+  <link rel="stylesheet" href="viewer.css">
+  <script defer src="worlds.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Realistic Map Generator</h1>
+    <p>陆地阶段 · 构造、地貌与海岸</p>
+  </header>
+  <section class="controls" aria-label="地图设置">
+    <label>种子 <select id="seed"></select></label>
+    <label>世界
+      <select id="variant"></select>
+    </label>
+    <label>采样宽度 <select id="resolution"></select></label>
+    <label>地图尺度
+      <select id="scale"><option value="medium">中型 · 60° × 40°</option><option value="large">大型 · 150° × 100°</option><option value="huge" selected>巨大 · 全球</option></select>
+    </label>
+    <label>图层
+      <select id="layer"><option value="terrain">高程</option><option value="plate">板块与边界</option><option value="crust">大陆地壳</option><option value="geology">地貌信号</option></select>
+    </label>
+  </section>
+  <div id="status" role="status"></div>
+  <div class="layout">
+    <section class="map-panel" aria-label="主地图">
+      <canvas id="map" aria-label="主地图，点击查看地块"></canvas>
+      <ul id="legend" aria-label="图例"></ul>
+      <div id="inspect" aria-live="polite">点击地图查看地块。</div>
+    </section>
+    <section class="side" aria-label="全球概览和案例">
+      <h2>全球概览</h2>
+      <canvas id="overview" tabindex="0" aria-label="点击定位，方向键移动取景范围"></canvas>
+      <p class="hint">在中型或大型视图中，点击概览定位。</p>
+      <label>诊断案例 <select id="cases" aria-label="诊断案例"></select></label>
+      <p id="caseInfo"></p>
+      <dl id="stats"></dl>
+    </section>
+  </div>
+</main>
+</body>
+</html>
