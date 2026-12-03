@@ -1,0 +1,614 @@
+[
+  {
+    "group": "development",
+    "seed": 42,
+    "terrain_mode": "rifted",
+    "metrics": {
+      "512": {
+        "climate": {
+          "land_temperature_c": -0.656721204527041,
+          "land_rain_mm_yr": 204.10118282928116,
+          "land_runoff_mm_yr": 29.91143256541596,
+          "sea_surface_temperature_c": 17.44448349552563,
+          "land_actual_et_mm_yr": 148.8325734953856,
+          "land_snow_retention_mm_yr": 25.357176768479636
+        },
+        "hydrology": {
+          "river_cells": 1413,
+          "perennial_cells": 470,
+          "perennial_in_dry_climate": 0,
+          "perennial_in_dry_climate_importing_water": 0,
+          "navigable_cells": 106,
+          "navigable_mouths": 42,
+          "delta_candidates": 24,
+          "closed_basin_outlets": 10,
+          "overflow_lakes_ge_100_km2": 5,
+          "terminal_lakes_ge_100_km2": 9,
+          "max_strahler": 3
+        },
+        "performance": {
+          "climate": 3.2719445490001817,
+          "hydrology": 0.37839504499970644
+        },
+        "land_basins": 2477,
+        "terminal_outlets": 10,
+        "nav_cells": 106,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 4313954.621171696,
+        "navigable_reach_length_km": 8233.464023631352,
+        "perennial_reach_length_km": 36188.738491977056,
+        "navigation_area_proxy_km2": 642394.6890888253,
+        "maximum_abs_float32_land_balance_mm_yr": 0.0003662109375
+      },
+      "1024": {
+        "climate": {
+          "land_temperature_c": -0.5958188493154295,
+          "land_rain_mm_yr": 198.14348589562894,
+          "land_runoff_mm_yr": 32.056236504665826,
+          "sea_surface_temperature_c": 17.443993989612814,
+          "land_actual_et_mm_yr": 145.76620956933974,
+          "land_snow_retention_mm_yr": 20.321039821623394
+        },
+        "hydrology": {
+          "river_cells": 3768,
+          "perennial_cells": 1435,
+          "perennial_in_dry_climate": 0,
+          "perennial_in_dry_climate_importing_water": 0,
+          "navigable_cells": 149,
+          "navigable_mouths": 47,
+          "delta_candidates": 6,
+          "closed_basin_outlets": 13,
+          "overflow_lakes_ge_100_km2": 15,
+          "terminal_lakes_ge_100_km2": 11,
+          "max_strahler": 3
+        },
+        "performance": {
+          "climate": 26.90002572799949,
+          "hydrology": 1.7384559870006342
+        },
+        "land_basins": 5235,
+        "terminal_outlets": 13,
+        "nav_cells": 149,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 3289867.492657942,
+        "navigable_reach_length_km": 5796.467330128147,
+        "perennial_reach_length_km": 55440.31418803755,
+        "navigation_area_proxy_km2": 226465.64267711103,
+        "maximum_abs_float32_land_balance_mm_yr": 0.0006103515625
+      }
+    },
+    "resolution_comparisons": {
+      "land_temperature_c": {
+        "difference": 0.06090235521161147,
+        "limit": 3,
+        "pass": true
+      },
+      "land_rain_mm_yr": {
+        "difference": 0.02918991870142901,
+        "limit": 0.25,
+        "pass": true
+      },
+      "land_runoff_mm_yr": {
+        "difference": 0.06690754040754865,
+        "limit": 0.33,
+        "pass": true
+      },
+      "sea_surface_temperature_c": {
+        "difference": 0.0004895059128173784,
+        "limit": 2.5,
+        "pass": true
+      }
+    },
+    "pass_resolution": true
+  },
+  {
+    "group": "development",
+    "seed": 314159,
+    "terrain_mode": "rifted",
+    "metrics": {
+      "512": {
+        "climate": {
+          "land_temperature_c": 9.09695905101864,
+          "land_rain_mm_yr": 209.10820845860863,
+          "land_runoff_mm_yr": 34.4649859618564,
+          "sea_surface_temperature_c": 14.068090185008117,
+          "land_actual_et_mm_yr": 154.00880134937307,
+          "land_snow_retention_mm_yr": 20.63442114737914
+        },
+        "hydrology": {
+          "river_cells": 1460,
+          "perennial_cells": 515,
+          "perennial_in_dry_climate": 4,
+          "perennial_in_dry_climate_importing_water": 4,
+          "navigable_cells": 33,
+          "navigable_mouths": 6,
+          "delta_candidates": 3,
+          "closed_basin_outlets": 2,
+          "overflow_lakes_ge_100_km2": 9,
+          "terminal_lakes_ge_100_km2": 2,
+          "max_strahler": 3
+        },
+        "performance": {
+          "climate": 5.564574922000247,
+          "hydrology": 0.544250197999645
+        },
+        "land_basins": 1977,
+        "terminal_outlets": 2,
+        "nav_cells": 33,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 4556976.666422508,
+        "navigable_reach_length_km": 2572.1486350516043,
+        "perennial_reach_length_km": 39905.727406823695,
+        "navigation_area_proxy_km2": 199354.93213660183,
+        "maximum_abs_float32_land_balance_mm_yr": 0.0003662109375
+      },
+      "1024": {
+        "climate": {
+          "land_temperature_c": 9.182156683181052,
+          "land_rain_mm_yr": 204.1753702918928,
+          "land_runoff_mm_yr": 36.80830680004597,
+          "sea_surface_temperature_c": 14.04729834399975,
+          "land_actual_et_mm_yr": 149.4202510979906,
+          "land_snow_retention_mm_yr": 17.946812393856263
+        },
+        "hydrology": {
+          "river_cells": 3854,
+          "perennial_cells": 1488,
+          "perennial_in_dry_climate": 1,
+          "perennial_in_dry_climate_importing_water": 1,
+          "navigable_cells": 65,
+          "navigable_mouths": 9,
+          "delta_candidates": 5,
+          "closed_basin_outlets": 6,
+          "overflow_lakes_ge_100_km2": 19,
+          "terminal_lakes_ge_100_km2": 4,
+          "max_strahler": 4
+        },
+        "performance": {
+          "climate": 33.95756494499983,
+          "hydrology": 2.193244140999923
+        },
+        "land_basins": 4090,
+        "terminal_outlets": 6,
+        "nav_cells": 65,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 3681970.1607157215,
+        "navigable_reach_length_km": 2529.7723274701193,
+        "perennial_reach_length_km": 57771.03300123458,
+        "navigation_area_proxy_km2": 97847.79108826506,
+        "maximum_abs_float32_land_balance_mm_yr": 0.00048828125
+      }
+    },
+    "resolution_comparisons": {
+      "land_temperature_c": {
+        "difference": 0.08519763216241216,
+        "limit": 3,
+        "pass": true
+      },
+      "land_rain_mm_yr": {
+        "difference": 0.023589882975312552,
+        "limit": 0.25,
+        "pass": true
+      },
+      "land_runoff_mm_yr": {
+        "difference": 0.06366282619081634,
+        "limit": 0.33,
+        "pass": true
+      },
+      "sea_surface_temperature_c": {
+        "difference": 0.02079184100836784,
+        "limit": 2.5,
+        "pass": true
+      }
+    },
+    "pass_resolution": true
+  },
+  {
+    "group": "development",
+    "seed": 524287,
+    "terrain_mode": "rifted",
+    "metrics": {
+      "512": {
+        "climate": {
+          "land_temperature_c": 8.82940077143382,
+          "land_rain_mm_yr": 300.15750188970287,
+          "land_runoff_mm_yr": 31.19972031518736,
+          "sea_surface_temperature_c": 14.799993782876758,
+          "land_actual_et_mm_yr": 245.16758538657638,
+          "land_snow_retention_mm_yr": 23.790196187939102
+        },
+        "hydrology": {
+          "river_cells": 1518,
+          "perennial_cells": 481,
+          "perennial_in_dry_climate": 0,
+          "perennial_in_dry_climate_importing_water": 0,
+          "navigable_cells": 67,
+          "navigable_mouths": 40,
+          "delta_candidates": 18,
+          "closed_basin_outlets": 10,
+          "overflow_lakes_ge_100_km2": 4,
+          "terminal_lakes_ge_100_km2": 9,
+          "max_strahler": 3
+        },
+        "performance": {
+          "climate": 3.019911176000278,
+          "hydrology": 0.29796475100010866
+        },
+        "land_basins": 2016,
+        "terminal_outlets": 10,
+        "nav_cells": 67,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 4397920.52294758,
+        "navigable_reach_length_km": 5159.47865127916,
+        "perennial_reach_length_km": 36992.76373098337,
+        "navigation_area_proxy_km2": 401827.8732042821,
+        "maximum_abs_float32_land_balance_mm_yr": 0.0003662109375
+      },
+      "1024": {
+        "climate": {
+          "land_temperature_c": 9.0022955664892,
+          "land_rain_mm_yr": 291.8619160957584,
+          "land_runoff_mm_yr": 38.247347882610974,
+          "sea_surface_temperature_c": 14.77714396532283,
+          "land_actual_et_mm_yr": 234.06208318805528,
+          "land_snow_retention_mm_yr": 19.552485025092118
+        },
+        "hydrology": {
+          "river_cells": 4054,
+          "perennial_cells": 1775,
+          "perennial_in_dry_climate": 0,
+          "perennial_in_dry_climate_importing_water": 0,
+          "navigable_cells": 130,
+          "navigable_mouths": 31,
+          "delta_candidates": 10,
+          "closed_basin_outlets": 11,
+          "overflow_lakes_ge_100_km2": 25,
+          "terminal_lakes_ge_100_km2": 8,
+          "max_strahler": 4
+        },
+        "performance": {
+          "climate": 24.871666041000026,
+          "hydrology": 1.434556874000009
+        },
+        "land_basins": 4317,
+        "terminal_outlets": 11,
+        "nav_cells": 130,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 3845697.2533660205,
+        "navigable_reach_length_km": 5039.988407733459,
+        "perennial_reach_length_km": 68391.53579935584,
+        "navigation_area_proxy_km2": 196159.41677816148,
+        "maximum_abs_float32_land_balance_mm_yr": 0.0003814697265625
+      }
+    },
+    "resolution_comparisons": {
+      "land_temperature_c": {
+        "difference": 0.17289479505538097,
+        "limit": 3,
+        "pass": true
+      },
+      "land_rain_mm_yr": {
+        "difference": 0.027637442814915307,
+        "limit": 0.25,
+        "pass": true
+      },
+      "land_runoff_mm_yr": {
+        "difference": 0.18426447734504994,
+        "limit": 0.33,
+        "pass": true
+      },
+      "sea_surface_temperature_c": {
+        "difference": 0.022849817553927565,
+        "limit": 2.5,
+        "pass": true
+      }
+    },
+    "pass_resolution": true
+  },
+  {
+    "group": "regression",
+    "seed": 1618033,
+    "terrain_mode": "old",
+    "metrics": {
+      "512": {
+        "climate": {
+          "land_temperature_c": -8.864596453173082,
+          "land_rain_mm_yr": 160.26268069337158,
+          "land_runoff_mm_yr": 15.794607295455828,
+          "sea_surface_temperature_c": 18.959773749955534,
+          "land_actual_et_mm_yr": 97.8987416689549,
+          "land_snow_retention_mm_yr": 46.56933172896087
+        },
+        "hydrology": {
+          "river_cells": 717,
+          "perennial_cells": 191,
+          "perennial_in_dry_climate": 0,
+          "perennial_in_dry_climate_importing_water": 0,
+          "navigable_cells": 28,
+          "navigable_mouths": 18,
+          "delta_candidates": 4,
+          "closed_basin_outlets": 4,
+          "overflow_lakes_ge_100_km2": 5,
+          "terminal_lakes_ge_100_km2": 4,
+          "max_strahler": 3
+        },
+        "performance": {
+          "climate": 3.119237494999652,
+          "hydrology": 0.45942057600041153
+        },
+        "land_basins": 2442,
+        "terminal_outlets": 4,
+        "nav_cells": 28,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 1902260.13514708,
+        "navigable_reach_length_km": 2167.3813636285176,
+        "perennial_reach_length_km": 14755.3021979095,
+        "navigation_area_proxy_km2": 169453.3355675809,
+        "maximum_abs_float32_land_balance_mm_yr": 0.00042724609375
+      },
+      "1024": {
+        "climate": {
+          "land_temperature_c": -8.863761593942323,
+          "land_rain_mm_yr": 151.45024574993772,
+          "land_runoff_mm_yr": 16.62393091641797,
+          "sea_surface_temperature_c": 18.976745146261887,
+          "land_actual_et_mm_yr": 95.61664576540743,
+          "land_snow_retention_mm_yr": 39.20966906811234
+        },
+        "hydrology": {
+          "river_cells": 1712,
+          "perennial_cells": 573,
+          "perennial_in_dry_climate": 0,
+          "perennial_in_dry_climate_importing_water": 0,
+          "navigable_cells": 17,
+          "navigable_mouths": 10,
+          "delta_candidates": 2,
+          "closed_basin_outlets": 6,
+          "overflow_lakes_ge_100_km2": 20,
+          "terminal_lakes_ge_100_km2": 5,
+          "max_strahler": 3
+        },
+        "performance": {
+          "climate": 20.564570348000416,
+          "hydrology": 2.4407436559995404
+        },
+        "land_basins": 5149,
+        "terminal_outlets": 6,
+        "nav_cells": 17,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 1407428.8433082174,
+        "navigable_reach_length_km": 659.4116950741223,
+        "perennial_reach_length_km": 22200.33358430223,
+        "navigation_area_proxy_km2": 25777.659388333417,
+        "maximum_abs_float32_land_balance_mm_yr": 0.000396728515625
+      }
+    },
+    "resolution_comparisons": {
+      "land_temperature_c": {
+        "difference": 0.0008348592307587666,
+        "limit": 3,
+        "pass": true
+      },
+      "land_rain_mm_yr": {
+        "difference": 0.0549874425244051,
+        "limit": 0.25,
+        "pass": true
+      },
+      "land_runoff_mm_yr": {
+        "difference": 0.049887335620667925,
+        "limit": 0.33,
+        "pass": true
+      },
+      "sea_surface_temperature_c": {
+        "difference": 0.016971396306352915,
+        "limit": 2.5,
+        "pass": true
+      }
+    },
+    "pass_resolution": true
+  },
+  {
+    "group": "held_out",
+    "seed": 3761887,
+    "terrain_mode": "old",
+    "metrics": {
+      "512": {
+        "climate": {
+          "land_temperature_c": 6.799111418015826,
+          "land_rain_mm_yr": 231.60765210441753,
+          "land_runoff_mm_yr": 32.79982450106389,
+          "sea_surface_temperature_c": 14.902595273122815,
+          "land_actual_et_mm_yr": 175.7002205920504,
+          "land_snow_retention_mm_yr": 23.107607011303212
+        },
+        "hydrology": {
+          "river_cells": 1766,
+          "perennial_cells": 611,
+          "perennial_in_dry_climate": 26,
+          "perennial_in_dry_climate_importing_water": 26,
+          "navigable_cells": 97,
+          "navigable_mouths": 38,
+          "delta_candidates": 19,
+          "closed_basin_outlets": 17,
+          "overflow_lakes_ge_100_km2": 5,
+          "terminal_lakes_ge_100_km2": 15,
+          "max_strahler": 4
+        },
+        "performance": {
+          "climate": 6.318923445999644,
+          "hydrology": 0.486420717999863
+        },
+        "land_basins": 1858,
+        "terminal_outlets": 17,
+        "nav_cells": 97,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 6218266.988666205,
+        "navigable_reach_length_km": 7509.317312376884,
+        "perennial_reach_length_km": 47146.29039123201,
+        "navigation_area_proxy_km2": 586454.5086801132,
+        "maximum_abs_float32_land_balance_mm_yr": 0.0003662109375
+      },
+      "1024": {
+        "climate": {
+          "land_temperature_c": 6.794651979313752,
+          "land_rain_mm_yr": 218.95155361758867,
+          "land_runoff_mm_yr": 34.35395127572642,
+          "sea_surface_temperature_c": 14.963125387814898,
+          "land_actual_et_mm_yr": 168.78540882369305,
+          "land_snow_retention_mm_yr": 15.812193518169197
+        },
+        "hydrology": {
+          "river_cells": 4429,
+          "perennial_cells": 1476,
+          "perennial_in_dry_climate": 0,
+          "perennial_in_dry_climate_importing_water": 0,
+          "navigable_cells": 112,
+          "navigable_mouths": 25,
+          "delta_candidates": 7,
+          "closed_basin_outlets": 29,
+          "overflow_lakes_ge_100_km2": 14,
+          "terminal_lakes_ge_100_km2": 25,
+          "max_strahler": 3
+        },
+        "performance": {
+          "climate": 20.351429926000492,
+          "hydrology": 1.1319638200002373
+        },
+        "land_basins": 4021,
+        "terminal_outlets": 29,
+        "nav_cells": 112,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 3134888.8021844765,
+        "navigable_reach_length_km": 4360.134163491283,
+        "perennial_reach_length_km": 56930.587733207365,
+        "navigation_area_proxy_km2": 170276.7087342433,
+        "maximum_abs_float32_land_balance_mm_yr": 0.00049591064453125
+      }
+    },
+    "resolution_comparisons": {
+      "land_temperature_c": {
+        "difference": 0.004459438702074436,
+        "limit": 3,
+        "pass": true
+      },
+      "land_rain_mm_yr": {
+        "difference": 0.05464456105760704,
+        "limit": 0.25,
+        "pass": true
+      },
+      "land_runoff_mm_yr": {
+        "difference": 0.045238661549847375,
+        "limit": 0.33,
+        "pass": true
+      },
+      "sea_surface_temperature_c": {
+        "difference": 0.06053011469208336,
+        "limit": 2.5,
+        "pass": true
+      }
+    },
+    "pass_resolution": true
+  },
+  {
+    "group": "held_out",
+    "seed": 7777771,
+    "terrain_mode": "old",
+    "metrics": {
+      "512": {
+        "climate": {
+          "land_temperature_c": 6.310454576281279,
+          "land_rain_mm_yr": 190.28776222966118,
+          "land_runoff_mm_yr": 25.886544450379187,
+          "sea_surface_temperature_c": 15.713595201390703,
+          "land_actual_et_mm_yr": 139.7481431157072,
+          "land_snow_retention_mm_yr": 24.65307466357481
+        },
+        "hydrology": {
+          "river_cells": 1129,
+          "perennial_cells": 186,
+          "perennial_in_dry_climate": 0,
+          "perennial_in_dry_climate_importing_water": 0,
+          "navigable_cells": 18,
+          "navigable_mouths": 10,
+          "delta_candidates": 4,
+          "closed_basin_outlets": 9,
+          "overflow_lakes_ge_100_km2": 4,
+          "terminal_lakes_ge_100_km2": 8,
+          "max_strahler": 3
+        },
+        "performance": {
+          "climate": 6.269698334999703,
+          "hydrology": 0.4306681950001803
+        },
+        "land_basins": 1722,
+        "terminal_outlets": 9,
+        "nav_cells": 18,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 1748442.09862518,
+        "navigable_reach_length_km": 1390.7973619886488,
+        "perennial_reach_length_km": 14338.117591396574,
+        "navigation_area_proxy_km2": 107659.1301246213,
+        "maximum_abs_float32_land_balance_mm_yr": 0.0006103515625
+      },
+      "1024": {
+        "climate": {
+          "land_temperature_c": 6.303888140614403,
+          "land_rain_mm_yr": 182.54690888292015,
+          "land_runoff_mm_yr": 27.811821238618084,
+          "sea_surface_temperature_c": 15.713003746408896,
+          "land_actual_et_mm_yr": 135.63466481649024,
+          "land_snow_retention_mm_yr": 19.100422827811816
+        },
+        "hydrology": {
+          "river_cells": 2944,
+          "perennial_cells": 488,
+          "perennial_in_dry_climate": 0,
+          "perennial_in_dry_climate_importing_water": 0,
+          "navigable_cells": 23,
+          "navigable_mouths": 9,
+          "delta_candidates": 3,
+          "closed_basin_outlets": 20,
+          "overflow_lakes_ge_100_km2": 9,
+          "terminal_lakes_ge_100_km2": 13,
+          "max_strahler": 4
+        },
+        "performance": {
+          "climate": 34.30248947899963,
+          "hydrology": 1.8859385860005204
+        },
+        "land_basins": 3712,
+        "terminal_outlets": 20,
+        "nav_cells": 23,
+        "any_downstream_navigation": true,
+        "water_access_candidate_area_km2": 1255227.670185784,
+        "navigable_reach_length_km": 889.4482302207496,
+        "perennial_reach_length_km": 18832.665179333693,
+        "navigation_area_proxy_km2": 34554.56940757265,
+        "maximum_abs_float32_land_balance_mm_yr": 0.0008544921875
+      }
+    },
+    "resolution_comparisons": {
+      "land_temperature_c": {
+        "difference": 0.006566435666875314,
+        "limit": 3,
+        "pass": true
+      },
+      "land_rain_mm_yr": {
+        "difference": 0.04067972241640259,
+        "limit": 0.25,
+        "pass": true
+      },
+      "land_runoff_mm_yr": {
+        "difference": 0.06922512451523868,
+        "limit": 0.33,
+        "pass": true
+      },
+      "sea_surface_temperature_c": {
+        "difference": 0.0005914549818069048,
+        "limit": 2.5,
+        "pass": true
+      }
+    },
+    "pass_resolution": true
+  }
+]

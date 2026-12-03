@@ -1,0 +1,12 @@
+{
+  "seed": 314159,
+  "auto": "rifted",
+  "checks": [
+    "offline file entry",
+    "automatic and explicit variants",
+    "three scales",
+    "distinct baseline and candidate rasters",
+    "macro event jump",
+    "inspection and mobile layout"
+  ]
+}

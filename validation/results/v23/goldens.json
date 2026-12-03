@@ -1,0 +1,28 @@
+{
+  "climate": {
+    "orbital_symmetric": true,
+    "opposite_gyres": true,
+    "west_stronger_east": true,
+    "ocean_divergence": {
+      "relative_divergence": 3.6124981970348254e-17,
+      "relative_shore_flux": 0.0
+    },
+    "offshore_cooling_c": 7.484503944996682,
+    "cold_coast_precipitation_reduction_pct": 2.9615663002559134,
+    "orographic_windward_ratio": 3.560457645042142,
+    "orographic_lee_ratio": 0.12336783829696724,
+    "seasonal_itcz_response": true,
+    "lapse_rate": true,
+    "snow_accumulation_and_melt": true
+  },
+  "hydrology": {
+    "terminal_count": 1,
+    "overflow_count": 1,
+    "two_tributaries_outflow_m3_s": 7600.0,
+    "junction_strahler": 2,
+    "east_west_dateline_link": true,
+    "arid_throughflow": true,
+    "low_gradient_depositional_candidate": true,
+    "rocky_or_low_sediment_rejected": true
+  }
+}

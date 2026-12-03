@@ -1,0 +1,28 @@
+{
+  "exact_environment_arrays": 28,
+  "legacy_src_and_viewer_verified_paths": [
+    "src/audit.py",
+    "src/auto_world.py",
+    "src/axes.py",
+    "src/contact.py",
+    "src/drift.py",
+    "src/experiment.py",
+    "src/export.py",
+    "src/features.py",
+    "src/generate.py",
+    "src/growth.py",
+    "src/land.py",
+    "src/macro.py",
+    "src/ocean.py",
+    "src/rift.py",
+    "src/shelf.py",
+    "src/terrain_transport.py",
+    "src/world.py",
+    "viewer/index.html",
+    "viewer/viewer.css",
+    "viewer/viewer.js",
+    "viewer/worlds.js"
+  ],
+  "legacy_archive_sha256": "3acc34245eb43451076eaaaa3a7cbb5285c1c1ef4d9d094052eae0f5f29f7138",
+  "custom_offline_viewer_opened": true
+}

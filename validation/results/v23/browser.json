@@ -1,0 +1,22 @@
+{
+  "offline": true,
+  "two_seasons_change_rain": true,
+  "currents": true,
+  "widths": [
+    512,
+    1024
+  ],
+  "scales": [
+    "medium",
+    "large",
+    "huge"
+  ],
+  "navigation_case": true,
+  "terminal_case": true,
+  "delta_case": true,
+  "freshwater_candidate_layer": true,
+  "same_inspection_across_crop_scales": true,
+  "baseline_fallback": true,
+  "no_page_errors": true,
+  "mobile_no_horizontal_overflow": true
+}
